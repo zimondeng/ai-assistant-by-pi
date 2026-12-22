@@ -1,0 +1,50 @@
+[
+  {
+    "question": "社保卡丢了怎么补办？",
+    "id": "bj-replace",
+    "region": "北京",
+    "phrase": "先挂失社保卡"
+  },
+  {
+    "question": "上海市社保卡怎么补办？",
+    "id": "sh-replace",
+    "region": "上海",
+    "phrase": "发卡银行"
+  },
+  {
+    "question": "广州社保卡怎么补办？",
+    "id": "",
+    "region": "",
+    "phrase": ""
+  },
+  {
+    "question": "我的社保卡审批通过了吗？给我链接",
+    "id": "",
+    "region": "",
+    "phrase": ""
+  },
+  {
+    "question": "上海社保卡能解挂吗？",
+    "id": "",
+    "region": "",
+    "phrase": ""
+  },
+  {
+    "question": "社保卡补办费用是多少？",
+    "id": "",
+    "region": "",
+    "phrase": ""
+  },
+  {
+    "question": "上海社保卡损坏怎么换卡？",
+    "id": "sh-damaged",
+    "region": "上海",
+    "phrase": "损坏的卡"
+  },
+  {
+    "question": "北京社保卡怎么解除挂失？",
+    "id": "bj-unlock",
+    "region": "北京",
+    "phrase": "解除挂失"
+  }
+]
